@@ -1,0 +1,145 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Personal journal profile, account details, font preferences, and writing goals for a signed-in user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name of the journal owner (1-80 characters)."
+        },
+        "bio": {
+          "type": "string",
+          "description": "Optional personal bio or daily mantra (0-160 characters)."
+        },
+        "journalTitle": {
+          "type": "string",
+          "description": "Custom title for the user's diary journal (1-60 characters)."
+        },
+        "dailyGoalWords": {
+          "type": "integer",
+          "description": "Daily writing word count target (50-5000)."
+        },
+        "fontStyle": {
+          "type": "string",
+          "enum": ["EDITORIAL", "MODERN", "CLASSIC", "TYPEWRITER"],
+          "description": "Selected typography font family preset."
+        },
+        "fontScale": {
+          "type": "string",
+          "enum": ["SMALL", "MEDIUM", "LARGE"],
+          "description": "Selected typography scale preset."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was last updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "journalTitle",
+        "dailyGoalWords",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "DiaryEntry": {
+      "title": "DiaryEntry",
+      "description": "A single personal diary and mood journal entry owned by a user.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the entry author."
+        },
+        "title": {
+          "type": "string",
+          "description": "Entry headline (1-120 characters)."
+        },
+        "content": {
+          "type": "string",
+          "description": "Full journal prose body (1-10000 characters)."
+        },
+        "mood": {
+          "type": "string",
+          "enum": ["RADIANT", "CALM", "REFLECTIVE", "TIRED", "STRESSED"],
+          "description": "Primary mood selected for the day."
+        },
+        "weather": {
+          "type": "string",
+          "enum": ["SUNNY", "CLOUDY", "RAINY", "BREEZY", "STARRY"],
+          "description": "Weather atmosphere recorded for the day."
+        },
+        "tags": {
+          "type": "array",
+          "description": "Up to 10 short topic tags (each 1-30 characters)."
+        },
+        "entryDate": {
+          "type": "string",
+          "description": "Calendar date of the entry in YYYY-MM-DD format."
+        },
+        "favorite": {
+          "type": "boolean",
+          "description": "Whether the user bookmarked this entry as a favorite."
+        },
+        "gratitude": {
+          "type": "string",
+          "description": "Optional brief gratitude highlight for the day (0-300 characters)."
+        },
+        "wordCount": {
+          "type": "integer",
+          "description": "Computed word count for the entry (0-50000)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the entry was created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the entry was last updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "title",
+        "content",
+        "mood",
+        "weather",
+        "tags",
+        "entryDate",
+        "favorite",
+        "wordCount",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Per-user account profile, font settings, and writing goal preferences."
+    },
+    "/users/{userId}/entries/{entryId}": {
+      "schema": {
+        "$ref": "#/entities/DiaryEntry"
+      },
+      "description": "User-isolated personal diary and mood journal entries."
+    }
+  }
+}

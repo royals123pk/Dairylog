@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">DairyLog</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_tagline">Reflect clearly, every single day.</string>
+    <string name="auth_subtitle">Your private liquid-glass journal for daily thoughts, mood check-ins, and effortless cloud sync.</string>
+    <string name="auth_sign_in_google">Continue with Google</string>
+    <string name="auth_signing_in">Signing in…</string>
+    <string name="auth_feature_sync_title">Private Cloud Sync</string>
+    <string name="auth_feature_sync_desc">Secured by Firebase Auth and synced automatically.</string>
+    <string name="auth_feature_mood_title">Mood &amp; Weather Rhythm</string>
+    <string name="auth_feature_mood_desc">Track emotional balance across your visual calendar.</string>
+    <string name="auth_feature_gratitude_title">Daily Prompts &amp; Gratitude</string>
+    <string name="auth_feature_gratitude_desc">Gentle daily sparks whenever you open a fresh page.</string>
+    <string name="auth_secure_badge">Secured with Firebase Auth</string>
+    <string name="auth_error_missing_config">Google Sign-In configuration missing. Please check Firebase setup.</string>
+    <string name="auth_error_generic">Could not sign in with Google. Please try again.</string>
+
+    <!-- Navigation -->
+    <string name="nav_journal">Dashboard</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_insights">Insights</string>
+
+    <!-- Journal / Dashboard Screen -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="default_journal_title">DairyLog</string>
+    <string name="dashboard_today_goal">Today\'s Writing Goal</string>
+    <string name="dashboard_quick_mood">Quick Mood Check-In</string>
+    <string name="dashboard_recent_entries">Recent Entries</string>
+    <string name="dashboard_this_month">This Month</string>
+    <string name="search_entries_placeholder">Search entries, tags, or gratitude…</string>
+    <string name="clear_search_cd">Clear search</string>
+    <string name="filter_all_moods">All</string>
+    <string name="filter_favorites">Favorites</string>
+    <string name="daily_prompt_label">DAILY PROMPT</string>
+    <string name="daily_prompt_action">Write about this</string>
+    <string name="daily_prompt_next_cd">Next writing prompt</string>
+    <string name="fab_new_entry">New Entry</string>
+    <string name="empty_journal_title">Your first page awaits</string>
+    <string name="empty_journal_body">Write a few honest lines about today, choose your mood, and start building your personal archive.</string>
+    <string name="empty_filter_title">No matching entries</string>
+    <string name="empty_filter_body">Try clearing your search or choosing a different mood filter.</string>
+    <string name="retry_action">Try Again</string>
+    <string name="streak_days_label">%1$d-day streak</string>
+    <string name="words_count_label">%1$d words</string>
+    <string name="toggle_favorite_cd">Toggle favorite</string>
+
+    <!-- Calendar Screen -->
+    <string name="calendar_title">Mood Calendar</string>
+    <string name="calendar_prev_month_cd">Previous month</string>
+    <string name="calendar_next_month_cd">Next month</string>
+    <string name="calendar_entries_on_day">Entries on %1$s</string>
+    <string name="calendar_no_entries_day">No entries recorded on this day.</string>
+    <string name="calendar_write_for_day">Write for this day</string>
+    <string name="calendar_month_summary">%1$d entries this month</string>
+
+    <!-- Insights Screen -->
+    <string name="insights_title">Insights &amp; Settings</string>
+    <string name="stat_current_streak">Current Streak</string>
+    <string name="stat_longest_streak">Best Streak</string>
+    <string name="stat_total_entries">Entries</string>
+    <string name="stat_total_words">Words</string>
+    <string name="stat_days_unit">days</string>
+    <string name="mood_tapestry_title">Mood Tapestry</string>
+    <string name="mood_tapestry_empty">Add a few entries to watch your mood balance take shape.</string>
+    <string name="top_tags_title">Frequent Themes</string>
+    <string name="gratitude_jar_title">Gratitude Moments</string>
+    <string name="gratitude_jar_empty">Add a gratitude note to an entry and your highlights will gather here.</string>
+    <string name="settings_section_title">Journal Preferences</string>
+    <string name="settings_journal_title_label">Journal title</string>
+    <string name="settings_daily_goal_label">Daily word goal</string>
+    <string name="settings_save_prefs">Save Preferences</string>
+    <string name="settings_prefs_saved">Preferences saved</string>
+    <string name="settings_font_section_title">Font Settings</string>
+    <string name="settings_font_style_label">Font family</string>
+    <string name="settings_font_size_label">Text size</string>
+    <string name="settings_font_preview_label">Live preview</string>
+    <string name="settings_font_preview_sample">A calm mind notices the small beauty inside ordinary days.</string>
+    <string name="settings_font_saved">Font settings updated</string>
+    <string name="settings_account_title">Account Settings</string>
+    <string name="settings_account_display_name">Display name</string>
+    <string name="settings_account_bio">Personal bio / mantra</string>
+    <string name="settings_account_bio_placeholder">A short intention for your journal…</string>
+    <string name="settings_account_save">Save Account Profile</string>
+    <string name="settings_account_saved">Account profile updated</string>
+    <string name="settings_account_synced_badge">Google Account · Cloud Sync Active</string>
+    <string name="settings_switch_account">Switch Account</string>
+    <string name="settings_sign_out">Sign Out</string>
+    <string name="settings_sign_out_confirm_title">Sign out of DairyLog?</string>
+    <string name="settings_sign_out_confirm_body">Your entries remain safely stored in the cloud and will reappear whenever you sign back in.</string>
+
+    <!-- Editor Screen -->
+    <string name="editor_new_title">New Entry</string>
+    <string name="editor_edit_title">Edit Entry</string>
+    <string name="editor_back_cd">Go back</string>
+    <string name="editor_save">Save</string>
+    <string name="editor_saving">Saving…</string>
+    <string name="editor_pick_date_cd">Select entry date</string>
+    <string name="editor_mood_question">How are you feeling?</string>
+    <string name="editor_weather_label">Atmosphere</string>
+    <string name="editor_title_placeholder">Give today a title…</string>
+    <string name="editor_body_placeholder">Write freely about your day, thoughts, or quiet moments…</string>
+    <string name="editor_gratitude_label">Gratitude note (optional)</string>
+    <string name="editor_gratitude_placeholder">One small thing you appreciated today…</string>
+    <string name="editor_tags_label">Tags (up to 10)</string>
+    <string name="editor_add_tag_placeholder">Add custom tag</string>
+    <string name="editor_add_tag_cd">Add tag</string>
+    <string name="editor_goal_progress">%1$d / %2$d words</string>
+    <string name="editor_error_title_required">Please add a title for your entry.</string>
+    <string name="editor_error_content_required">Write a few words in your entry before saving.</string>
+    <string name="editor_error_title_too_long">Title must be 120 characters or fewer.</string>
+    <string name="editor_error_content_too_long">Entry must be 10,000 characters or fewer.</string>
+    <string name="editor_error_gratitude_too_long">Gratitude note must be 300 characters or fewer.</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_edit_cd">Edit entry</string>
+    <string name="detail_delete_cd">Delete entry</string>
+    <string name="detail_gratitude_heading">Grateful For</string>
+    <string name="detail_delete_dialog_title">Delete this entry?</string>
+    <string name="detail_delete_dialog_body">This reflection will be permanently removed from your journal.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="entry_not_found">Entry not found.</string>
+</resources>
