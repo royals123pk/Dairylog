@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Closed linen diary cover silhouette centered inside 66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#FFF8EE"
+        android:pathData="M34,27 C30.7,27 28,29.7 28,33 L28,75 C28,78.3 30.7,81 34,81 L74,81 C77.3,81 80,78.3 80,75 L80,33 C80,29.7 77.3,27 74,27 Z" />
+    <!-- Spine groove accent -->
+    <path
+        android:fillColor="#E9D8C2"
+        android:pathData="M36,27 L41,27 L41,81 L36,81 Z" />
+    <!-- Bookmark ribbon hanging from top -->
+    <path
+        android:fillColor="#F0B144"
+        android:pathData="M59,27 L69,27 L69,50 L64,45.5 L59,50 Z" />
+    <!-- Minimal ruled journal lines -->
+    <path
+        android:fillColor="#C6A68D"
+        android:pathData="M47,57 L72,57 C73.1,57 74,57.9 74,59 C74,60.1 73.1,61 72,61 L47,61 C45.9,61 45,60.1 45,59 C45,57.9 45.9,57 47,57 Z" />
+    <path
+        android:fillColor="#C6A68D"
+        android:pathData="M47,66 L66,66 C67.1,66 68,66.9 68,68 C68,69.1 67.1,70 66,70 L47,70 C45.9,70 45,69.1 45,68 C45,66.9 45.9,66 47,66 Z" />
+</vector>
